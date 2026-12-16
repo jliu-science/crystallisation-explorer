@@ -1427,3 +1427,38 @@ h1, h2, h3, h4 { font-weight: 600; }
 button, .reset-button { font-weight: 500; }
 strong, b { font-weight: 600; }
 body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* Split footer: software copyright & experimental footage hardware attribution */
+.funding-note {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.24rem;
+  padding: 0.78rem 1.2rem;
+  line-height: 1.45;
+}
+.funding-note p {
+  margin: 0;
+}
+.funding-note .footer-copyright {
+  color: #e4f0ff;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+.funding-note .footer-attribution {
+  color: #b4caec;
+  font-weight: 400;
+  font-size: 0.85rem;
+}
+@media (max-width: 680px) {
+  .funding-note {
+    padding: 0.72rem 0.9rem;
+    gap: 0.3rem;
+  }
+  .funding-note .footer-copyright {
+    font-size: 0.84rem;
+  }
+  .funding-note .footer-attribution {
+    font-size: 0.79rem;
+  }
+}

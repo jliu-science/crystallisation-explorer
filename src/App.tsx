@@ -530,8 +530,11 @@ export default function App() {
         </aside>
       </section>
 
-      <footer className="funding-note">
-        This outreach demonstrator was developed with support from the ITSS Outreach Demonstrator Fund.
+      <footer className="funding-note" aria-label="Copyright and attribution">
+        <p className="footer-copyright">Interactive simulator software &amp; design © 2026 Jie Liu.</p>
+        <p className="footer-attribution">
+          Experimental hot-stage microscopy footage captured using imaging hardware supported by the TSN ROKS Outreach Fund (EPSRC / UK ITSS) at the University of Warwick.
+        </p>
       </footer>
     </main>
   );
